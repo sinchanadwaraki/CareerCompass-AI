@@ -1,9 +1,10 @@
 import streamlit as st
 from datetime import date
-from database import load_goal
+from database import create_table, load_goal
 
 
 def show_placement_dashboard():
+    create_table()
 
     st.title("🎓 Student Placement Dashboard")
 
